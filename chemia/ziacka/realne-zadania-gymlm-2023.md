@@ -1,6 +1,6 @@
 # Skutočné maturitné zadania z chémie – Gymnázium (gymlm.sk), 2023
 
-Zdroj: [Maturitné zadania z chémie – text na zverejnenie (gymlm.sk, 2023)](https://www.gymlm.sk/nfs/www/VedenieNaWeb/Maturity/2023/Zadania/CHE_MatZadania_Zverejnenie_2023.pdf). Uložená kópia: `zdroje/gymlm_zadania_2023_CHE.pdf`.
+Zdroj: [Maturitné zadania z chémie – text na zverejnenie (gymlm.sk, 2023)](https://www.gymlm.sk/nfs/www/VedenieNaWeb/Maturity/2023/Zadania/CHE_MatZadania_Zverejnenie_2023.pdf). Uložená kópia: `../zdroje/gymlm_zadania_2023_CHE.pdf`.
 
 Dokument obsahuje len názvy úloh a typ úlohy, nie ich znenie. Žiadny text úloh tu nie je.
 

@@ -6,7 +6,7 @@ Tento súbor je pre teba ako doučujúceho. Žiačka tu nemusí čítať nič, a
 
 ## 1. Východisko a limity
 
-- **Hlavný zdroj:** CP ŠPÚ 2019 (`cp_chemia_2019.pdf`). Pred každou hodinou over, či sa nezmenili na rok 2026, na [NÚCEM](https://www2.nucem.sk/sk/merania/narodne-merania/maturita).
+- **Hlavný zdroj:** CP ŠPÚ 2019 (`zdroje/cp_chemia_2019.pdf`). Pred každou hodinou over, či sa nezmenili na rok 2026, na [NÚCEM](https://www2.nucem.sk/sk/merania/narodne-merania/maturita).
 - **Materiály sú moje spracovanie.** Kontroloval som výpočty, ale rozsah učiva a kľúče odporúčam overiť s učiteľom chémie z jej školy. Ak máš prístup, pošli jej aspoň zoznam tém na jednotlivé hodiny.
 - **Žiadne vzorové zadania z gjh.sk** sa nepodarilo stiahnuť. Používaj tie vzorové zadania, ktoré sú v `vzorove-zadania.md`, a ak nájdeš oficiálne vzorové zadania, doplň ich.
 

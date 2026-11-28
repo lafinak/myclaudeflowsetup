@@ -27,7 +27,7 @@ Tento súbor má rovnakú funkciu ako informačný list predmetu: zhrnie, čo sk
 7. Organické látky, uhľovodíky a ich deriváty (7.1 až 7.5)
 8. Biochémia, látky v živých organizmoch (8.1 až 8.5)
 
-Podrobný obsah je v `studijny-plan.md` a v `cp_chemia_2019.pdf`.
+Podrobný obsah je v `studijny-plan.md` a v `zdroje/cp_chemia_2019.pdf`.
 
 ## Čo je v priečinku
 
@@ -37,6 +37,6 @@ Podrobný obsah je v `studijny-plan.md` a v `cp_chemia_2019.pdf`.
 
 ## Stav overenia
 
-- Platnosť CP pre rok 2026 **nie je overená**. Pozri `kontrola-pred-pouzitim.md`.
+- Platnosť CP pre rok 2026 **nie je overená**. Pozri `doucujuci/kontrola-pred-pouzitim.md`.
 - Termín skúšky a presná komisia sú v informácii školy. Nie sú tu uvedené.
 - Cvičné zadania a laboratórne karty sú cvičné, nie oficiálne.

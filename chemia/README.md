@@ -1,6 +1,6 @@
 # Maturita z chémie – študijný balík
 
-Materiál na prípravu na **internú časť maturity z chémie** (ústna forma). Hlavným zdrojom sú Cieľové požiadavky ŠPÚ, ktoré sú v priečinku uložené ako `cp_chemia_2019.pdf`.
+Materiál na prípravu na **internú časť maturity z chémie** (ústna forma). Hlavným zdrojom sú Cieľové požiadavky ŠPÚ, ktoré sú v priečinku uložené ako `zdroje/cp_chemia_2019.pdf`.
 
 > **Nie je to oficiálny materiál NÚCEM ani ŠPÚ.** Cvičné zadania a laboratórne karty sú pomôcka na učenie.
 
@@ -8,9 +8,9 @@ Materiál na prípravu na **internú časť maturity z chémie** (ústna forma).
 
 ## Ako začať
 
-1. Otvor `informacie-o-skuske.md`. Je tam štruktúra skúšky a hodnotenie.
-2. Prečítaj si `studijny-plan.md` a pozri si plán učenia na 8 týždňov.
-3. Pri každom týždni vypracuj otázky z `otazky-na-precvicovanie.md`.
+1. Otvor `ziacka/informacie-o-skuske.md`. Je tam štruktúra skúšky a hodnotenie.
+2. Prečítaj si `ziacka/studijny-plan.md` a pozri si plán učenia na 8 týždňov.
+3. Pri každom týždni vypracuj otázky z `ziacka/otazky-na-precvicovanie.md`.
 
 ---
 
@@ -19,38 +19,38 @@ Materiál na prípravu na **internú časť maturity z chémie** (ústna forma).
 ### Učenie
 | Súbor | Čo obsahuje | Ako s ním pracovať |
 |---|---|---|
-| `prednasky.md` | Výklad učiva po okruhoch (prečo, nie len čo) | Čítaj pred studijným plánom |
-| `studijny-plan.md` | Súhrn 8 tematických okruhov, vzorce, plán na 8 týždňov | Hlavný učebný materiál |
-| `tahak-vzorce.md` | Ťahák na 1 stranu: vzorce a kľúčové fakty | Rýchle opakovanie |
-| `otazky-na-precvicovanie.md` | 40 otázok s odpoveďami podľa okruhov | Precvičovanie a samotestovanie |
-| `karticky-anki.txt` | 40 otázok z `otazky-na-precvicovanie.md` vo formáte na import do Anki | Kartičky na opakovanie |
-| `laboratorne-ulohy.md` | 11 laboratórnych kariet (vrátane modelov a oddeľovania) pre úlohu 3: postup, pozorovanie, otázky komisie | Príprava na praktickú časť |
-| `realne-zadania-gymlm-2023.md` | 30 skutočných zadaní z gymlm.sk (2023): témy a typy úloh, bez textu úloh | Vzor štruktúry zadaní |
+| `ziacka/prednasky.md` | Výklad učiva po okruhoch (prečo, nie len čo) | Čítaj pred studijným plánom |
+| `ziacka/studijny-plan.md` | Súhrn 8 tematických okruhov, vzorce, plán na 8 týždňov | Hlavný učebný materiál |
+| `ziacka/tahak-vzorce.md` | Ťahák na 1 stranu: vzorce a kľúčové fakty | Rýchle opakovanie |
+| `ziacka/otazky-na-precvicovanie.md` | 40 otázok s odpoveďami podľa okruhov | Precvičovanie a samotestovanie |
+| `ziacka/karticky-anki.txt` | 40 otázok z `ziacka/otazky-na-precvicovanie.md` vo formáte na import do Anki | Kartičky na opakovanie |
+| `ziacka/laboratorne-ulohy.md` | 11 laboratórnych kariet (vrátane modelov a oddeľovania) pre úlohu 3: postup, pozorovanie, otázky komisie | Príprava na praktickú časť |
+| `ziacka/realne-zadania-gymlm-2023.md` | 30 skutočných zadaní z gymlm.sk (2023): témy a typy úloh, bez textu úloh | Vzor štruktúry zadaní |
 
 ### Simulácia skúšky
 | Súbor | Čo obsahuje | Ako s ním pracovať |
 |---|---|---|
-| `vzorove-zadania.md` | 10 cvičných zadaní (3 úlohy každé) s kľúčmi | Kľúče až po vlastnej odpovedi |
+| `ziacka/vzorove-zadania.md` | 10 cvičných zadaní (3 úlohy každé) s kľúčmi | Kľúče až po vlastnej odpovedi |
 
 ### Informácie o predmete a skúške
 | Súbor | Čo obsahuje | Ako s ním pracovať |
 |---|---|---|
-| `informacie-o-skuske.md` | Štruktúra skúšky, pravidlá hodnotenia, stav overenia | Najprv tento súbor |
-| `predmet.md` | Osnova predmetu: cieľ, učivo a výstupy po okruhoch, rozvrh, hodnotenie | Osnova predmetu |
+| `ziacka/informacie-o-skuske.md` | Štruktúra skúšky, pravidlá hodnotenia, stav overenia | Najprv tento súbor |
+| `ziacka/predmet.md` | Osnova predmetu: cieľ, učivo a výstupy po okruhoch, rozvrh, hodnotenie | Osnova predmetu |
 | `literatura.md` | Zdroje podľa STN ISO 690 a zdroje, ktoré sa nepodarilo overiť | Citácie a overenie |
 
 ### Pre doučujúceho
 | Súbor | Čo obsahuje |
 |---|---|
-| `pre-doucujuceho.md` | Štruktúra hodín, typické chyby, bezpečnosť, sledovanie pokroku |
+| `doucujuci/pre-doucujuceho.md` | Štruktúra hodín, typické chyby, bezpečnosť, sledovanie pokroku |
 
 ### Zdroje (ŠPÚ cieľové požiadavky)
 | Súbor | Platnosť | Použitie |
 |---|---|---|
-| `cp_chemia_2019.pdf` | Od 1. 9. 2019 | Autoritatívny zdroj, čo všetko treba vedieť |
-| `cp_chemia_2013_2014.pdf` | 2013 | Len na porovnanie |
-| `chemia_cp.pdf` | 2010 | Len na porovnanie |
-| `chemia_statpedu.pdf` | 2008 | Len na porovnanie |
+| `zdroje/cp_chemia_2019.pdf` | Od 1. 9. 2019 | Autoritatívny zdroj, čo všetko treba vedieť |
+| `zdroje/cp_chemia_2013_2014.pdf` | 2013 | Len na porovnanie |
+| `zdroje/chemia_cp.pdf` | 2010 | Len na porovnanie |
+| `zdroje/chemia_statpedu.pdf` | 2008 | Len na porovnanie |
 
 Staršie verzie CP majú iné členenie tém. Učiť sa podľa nich netreba.
 
@@ -81,6 +81,6 @@ Staršie verzie CP majú iné členenie tém. Učiť sa podľa nich netreba.
 
 ## Odporúčaný postup
 
-1. **Týždne 1–6:** uč sa podľa `studijny-plan.md`. Na konci každého týždňa vypracuj príslušné otázky z `otazky-na-precvicovanie.md`.
+1. **Týždne 1–6:** uč sa podľa `ziacka/studijny-plan.md`. Na konci každého týždňa vypracuj príslušné otázky z `ziacka/otazky-na-precvicovanie.md`.
 2. **Pri otázkach:** najprv odpovedz nahlas bez pozretia odpovede. Až potom porovnaj.
 3. **Týždne 7–8:** simuluj ústnu skúšku. Vytiahni si náhodne tri otázky z rôznych okruhov a odpovedaj nahlas.

@@ -1,6 +1,6 @@
 # Chémia – maturitný predmet (internú časť, ústna forma)
 
-**Podklad:** Cieľové požiadavky na vedomosti a zručnosti maturantov z chémie (ŠPÚ, 2019), platnosť od 1. 9. 2019. Platnosť pre rok 2026 nie je overená (pozri `kontrola-pred-pouzitim.md`).
+**Podklad:** Cieľové požiadavky na vedomosti a zručnosti maturantov z chémie (ŠPÚ, 2019), platnosť od 1. 9. 2019. Platnosť pre rok 2026 nie je overená (pozri `doucujuci/kontrola-pred-pouzitim.md`).
 
 **Forma skúšky:** ústna forma internej časti pred trojčlennou komisiou. Žiak si žrebuje jedno z najmenej 30 zadaní. Každé zadanie má 3 úlohy.
 
@@ -264,5 +264,5 @@ Pozri `literatura.md` (STN ISO 690) a `realne-zadania-gymlm-2023.md` (názvy té
 ## Stav overenia
 
 - Obsah a výstupy zodpovedajú CP 2019 (prečítané celé).
-- Platnosť CP 2026 **nie je overená** (`kontrola-pred-pouzitim.md`).
+- Platnosť CP 2026 **nie je overená** (`doucujuci/kontrola-pred-pouzitim.md`).
 - Kľúče a laboratórne karty **neboli odborne skontrolované** učiteľom chémie.

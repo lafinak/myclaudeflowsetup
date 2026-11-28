@@ -1,6 +1,6 @@
 # Študijný plán – maturita z chémie (podľa CP ŠPÚ 2019)
 
-Tento súbor zhrňuje osem tematických okruhov z cieľových požiadaviek 2019. Pri každom okruhu sú hlavné pojmy, vzorce a body, ktoré sa na skúške najčastejšie objavujú. Ak ti niektorý bod nedáva zmysel alebo nechápeš prečo, pozri si výklad v `prednasky.md` — tento súbor je na rýchle opakovanie, nie na prvé učenie. Podrobné požiadavky sú v `cp_chemia_2019.pdf`.
+Tento súbor zhrňuje osem tematických okruhov z cieľových požiadaviek 2019. Pri každom okruhu sú hlavné pojmy, vzorce a body, ktoré sa na skúške najčastejšie objavujú. Ak ti niektorý bod nedáva zmysel alebo nechápeš prečo, pozri si výklad v `prednasky.md` — tento súbor je na rýchle opakovanie, nie na prvé učenie. Podrobné požiadavky sú v `zdroje/cp_chemia_2019.pdf`.
 
 ---
 
