@@ -1,0 +1,16 @@
+@page { size: A4; margin: 22mm 20mm 22mm 22mm; }
+html { font-family: "DejaVu Serif", Georgia, serif; font-size: 10.5pt; line-height: 1.5; color: #1a1a1a; }
+body { margin: 0; }
+h1 { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20pt; color: #1b497d; border-bottom: 2px solid #1b497d; padding-bottom: 4pt; margin-top: 0; page-break-before: always; }
+h1.title { page-break-before: auto; border: none; }
+h2 { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13pt; color: #1b497d; margin-top: 18pt; }
+h3 { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11pt; margin-top: 12pt; }
+blockquote { border-left: 3px solid #9bb7d8; margin: 6pt 0; padding: 2pt 10pt; background: #f4f8fc; color: #333; font-size: 9.5pt; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; margin: 8pt 0; }
+th { background: #1b497d; color: #fff; text-align: left; padding: 4pt; }
+td { border: 1px solid #bbb; padding: 3pt 4pt; vertical-align: top; }
+tr { page-break-inside: avoid; }
+hr { border: none; border-top: 1px solid #ccc; margin: 14pt 0; }
+#TOC { page-break-after: always; }
+#TOC ul { list-style: none; padding-left: 0; font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10pt; }
+#TOC li { margin: 4pt 0; }
