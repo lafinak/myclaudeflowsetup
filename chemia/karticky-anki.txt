@@ -1,0 +1,43 @@
+#separator:tab
+#html:false
+#tags column:3
+Koľko gramov NaOH treba na prípravu 500 cm³ roztoku s koncentráciou 0,1 mol/dm³? (M(NaOH) = 40 g/mol)	n = c · V = 0,1 · 0,5 = 0,05 mol. m = n · M = 0,05 · 40 = 2 g.	okruh1
+Pripravili sme roztok z 25 g cukru a 225 g vody. Aký je hmotnostný zlomok cukru?	m(roztoku) = 25 + 225 = 250 g. w = 25 / 250 = 0,10 = 10 %.	okruh1
+Ako pripravíš 250 cm³ roztoku s c = 0,2 mol/dm³ zriedením roztoku s c = 1 mol/dm³?	c₁ · V₁ = c₂ · V₂ → 1 · V₁ = 0,2 · 0,25 → V₁ = 0,05 dm³ = 50 cm³ koncentrovaného roztoku. Doplníš vodou do 250 cm³.	okruh1
+Vymenuj tri metódy oddeľovania zložiek zmesí a uveď príklad použitia.	filtrácia (piesok a voda), destilácia (oddelenie vody od soli), kryštalizácia (získanie soli z roztoku). Ďalej usadzovanie, sublimácia, odparovanie.	okruh1
+Určite počet protónov, neutrónov a elektrónov v iónu ²³Na⁺.	Z = 11 (protóny), A = 23, N = A − Z = 12 (neutróny). Elektróny: 11 − 1 = 10.	okruh2
+Zapíšte elektrónovú konfiguráciu atómu kyslíka (Z = 8).	1s² 2s² 2p⁴.	okruh2
+Ktorý prvok má vyššiu elektronegativitu, fluór alebo chlór? Vysvetli prečo.	Fluór. Je v tej istej skupine, ale v kratšej perióde, takže jeho valenčné elektróny sú bližšie k jadru a jadro na ne silnejšie pôsobí.	okruh2
+Ako sa mení ionizačná energia v skupine a v perióde?	v skupine smerom nadol klesá, v perióde zľava doprava rastie.	okruh2
+Určte oxidačné číslo síry v H₂SO₄ a mangánu v KMnO₄.	H₂SO₄: 2·(+1) + S + 4·(−2) = 0 → S = +6. KMnO₄: +1 + Mn + 4·(−2) = 0 → Mn = +7.	okruh3
+Napíšte vzorec a názov: kyselina siričitá, hydrogénuhličitan sodný, hydroxid vápenatý.	H₂SO₃; NaHCO₃; Ca(OH)₂.	okruh3
+Nakreslite štruktúrny vzorec molekuly vody a vysvetlite jej polaritu.	H–O–H s väzbovým uhlom približne 104,5°. Kyslík je elektronegatívnejší ako vodík, na kyslíku je čiastkový záporný náboj, na vodíkoch kladný. Molekula je polárna, lebo jej tvar nie je symetrický.	okruh3
+Určte typ väzby v látkach H₂, HCl, NaCl a vysvetli rozdiel.	H₂ – nepolárna kovalentná (rovnaké elektronegativity). HCl – polárna kovalentná (rozdiel elektronegativít ≈ 1,0; Pauling: 3,16 − 2,20 = 0,96). NaCl – iónová (veľký rozdiel elektronegativít, ≈ 2,2; 3,16 − 0,93 = 2,23, prenos elektrónu).	okruh4
+Prečo má etanol vyššiu teplotu varu ako dietyléter, hoci majú rovnaký počet atómov?	etanol tvorí vodíkové väzby medzi molekulami (–OH skupina), dietyléter nie. Na prekonanie týchto väzieb treba viac energie.	okruh4
+Aké typy kryštálov poznáš? Uveď príklad každého.	iónové (NaCl), atómové (diamant), molekulové (ľad, jód), kovové (Fe, Cu).	okruh4
+Vypočítaj hmotnosť vzniknutého oxidu horečnatého pri spaľovaní 6 g horčíka. (M(Mg) = 24, M(MgO) = 40)	2 Mg + O₂ → 2 MgO. n(Mg) = 6 / 24 = 0,25 mol. Podľa rovnice vzniká rovnaké množstvo MgO: n = 0,25 mol. m = 0,25 · 40 = 10 g.	okruh5
+Je reakcia C + O₂ → CO₂ exotermická alebo endotermická? Napíšte termochemickú rovnicu, ak ΔH = −393,5 kJ/mol.	exotermická, lebo ΔH < 0. Termochemická rovnica: C(s) + O₂(g) → CO₂(g) ΔH = −393,5 kJ/mol.	okruh5
+Ako ovplyvní zvýšenie teploty rýchlosť reakcie?	zvýšenie teploty zvyšuje rýchlosť, lebo viac molekúl má energiu nad aktivačnou energiou a zrážky sú účinnejšie. Približne sa rýchlosť zdvojnásobí až strojnásobí pri zvýšení o 10 °C.	okruh5
+Ako posunie zvýšenie tlaku rovnováhu reakcie N₂ + 3 H₂ ⇌ 2 NH₃ a prečo?	posunie sa doprava, na stranu s menším počtom molekúl plynu (2 mol oproti 4 mol). Systém sa tak zmenšením objemu bráni zvýšenému tlaku.	okruh5
+Ako ovplyvní katalyzátor rovnováhu reakcie?	nemení rovnovážnu polohu, iba urýchli dosiahnutie rovnováhy. Zvyšuje rýchlosť priamej aj spätnej reakcie rovnako.	okruh5
+Vypočítaj pH roztoku HCl s koncentráciou 0,01 mol/dm³ a pH roztoku NaOH s koncentráciou 0,001 mol/dm³.	HCl je silná kyselina, [H₃O⁺] = 0,01 → pH = −log(0,01) = 2. NaOH: [OH⁻] = 0,001 → pOH = 3 → pH = 14 − 3 = 11.	okruh5
+Vysvetli Brønstedovu teóriu na reakcii HCl + H₂O → H₃O⁺ + Cl⁻.	HCl je kyselina (donor protónu), H₂O je zásada (akceptor protónu). H₃O⁺ je konjugovaná kyselina k H₂O a Cl⁻ je konjugovaná zásada k HCl.	okruh5
+Vyčísli redoxnú reakciu Zn + CuSO₄ → ZnSO₄ + Cu a urči oxidovadlo a redukovadlo.	Zn (0 → +2) sa oxiduje, je redukovadlom. Cu²⁺ (+2 → 0) sa redukuje, je oxidovadlom.	okruh5
+Čo sa deje na katóde a anóde pri elektrolýze vodného roztoku NaCl?	na katóde redukcia vody: 2 H₂O + 2 e⁻ → H₂ + 2 OH⁻. Na anóde oxidácia chloridových iónov: 2 Cl⁻ → Cl₂ + 2 e⁻.	okruh5
+Uveď dve podmienky, ktoré spôsobujú koróziu železa, a dva spôsoby ochrany.	podmienky: vlhkosť a kyslík (prípadne soľ). Ochrana: pozinkovanie, náter farbou, obetovaná anóda.	okruh5
+Opíš výrobu kyseliny sírovej kontaktným spôsobom v zjednodušenom zápise.	S + O₂ → SO₂; 2 SO₂ + O₂ → 2 SO₃ (katalyzátor V₂O₅); SO₃ + H₂O → H₂SO₄ (sa absorbuje v kyseline sírovej, nie priamo vo vode).	okruh6
+Prečo sa prechodná tvrdosť vody odstráni varom?	var rozkladá hydrogenuhličitany: Ca(HCO₃)₂ → CaCO₃↓ + CO₂ + H₂O. Uhličitan vápenatý sa vyzráža.	okruh6
+Ako dokážeme prítomnosť kyslíka a aké vlastnosti má ozón?	kyslík podporuje horenie (horiaca trieska sa rozhorí). Ozón je modrý plyn, silné oxidovadlo, chráni nás pred UV žiarením v ozónovej vrstve.	okruh6
+Zapíšte štruktúrny vzorec a názov všetkých izomérov butánu (C₄H₁₀).	n-bután (CH₃–CH₂–CH₂–CH₃) a 2-metylpropán (izobután, CH₃–CH(CH₃)–CH₃).	okruh7
+Napíšte reakciu propénu s HBr a vysvetlite, ktorý produkt prevláda (Markovnikovo pravidlo).	CH₂=CH–CH₃ + HBr → CH₃–CHBr–CH₃ (2-brómpropán). Podľa Markovnikovho pravidla sa vodík pridá na uhlík s väčším počtom vodíkov, bróm na uhlík s menším počtom vodíkov.	okruh7
+Napíšte reakciu benzénu s brómom v prítomnosti FeBr₃. Aký typ reakcie to je?	C₆H₆ + Br₂ → C₆H₅Br + HBr (katalyzátor FeBr₃). Je to substitúcia elektrofilom (SE), pretože bróm nahradí vodík na benzénovom jadre.	okruh7
+Napíšte reakciu oxidácie etanolu na kyselinu octovú. Aký je medziprodukt?	CH₃CH₂OH → CH₃CHO (etanal, medziprodukt) → CH₃COOH (kyselina etánová, octová).	okruh7
+Napíšte reakciu kyseliny octovej s etanolom. Aký produkt vznikne?	CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O. Vzniká etylacetát (ester) a voda. Ide o esterifikáciu.	okruh7
+Čo sa stane s tukom pri zásaditej hydrolýze? Ako sa nazýva tento proces?	tuk (triacylglycerol) sa rozloží na glycerol a soli mastných kyselín (mydlá). Proces sa nazýva zmydelnenie.	okruh8
+Ako dokážeme prítomnosť redukujúcich sacharidov?	Tollensovo činidlo (striebrové zrkadlo) alebo Fehlingovo činidlo (červená zrazenina Cu₂O). Redukujúce sacharidy (napr. glukóza) redukujú ióny kovu.	okruh8
+Napíšte rovnicu vzniku dipeptidu z glycínu a alanínu.	H₂N–CH₂–COOH + H₂N–CH(CH₃)–COOH → H₂N–CH₂–CO–NH–CH(CH₃)–COOH + H₂O. Vzniká peptidová väzba –CO–NH–.	okruh8
+Čo je denaturácia bielkovín a aké faktory ju spôsobujú?	zmena priestorovej štruktúry bielkoviny bez zmeny primárnej štruktúry (sekvencie aminokyselín). Spôsobujú ju teplo, kyseliny, zásady, ťažké kovy, organické rozpúšťadlá.	okruh8
+Uveď výsledok biuretovej reakcie a čo dokazuje.	fialové sfarbenie. Dokazuje prítomnosť peptidovej väzby v bielkovine.	okruh8
+Aké je rozdiel medzi DNA a RNA?	DNA je dvojvláknová, obsahuje deoxyribózu, bázy A, T, G, C. RNA je jednovláknová, obsahuje ribózu, bázy A, U, G, C.	okruh8
+Zapíš celkovú rovnicu fotosyntézy a uveď, kde prebiehajú jej dve fázy.	6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (za prítomnosti svetla). Svetelná fáza prebieha v tylakoidoch, temná fáza (Calvinov cyklus) v stróme chloroplastu.	okruh8
+Koľko ATP vzniká netto pri glykolýze jednej molekuly glukózy a kde prebieha?	netto 2 ATP (a 2 NADH). Prebieha v cytoplazme.	okruh8

@@ -19,8 +19,11 @@ Materiál na prípravu na **internú časť maturity z chémie** (ústna forma).
 ### Učenie
 | Súbor | Čo obsahuje | Ako s ním pracovať |
 |---|---|---|
+| `prednasky.md` | Výklad učiva po okruhoch (prečo, nie len čo) | Čítaj pred studijným plánom |
 | `studijny-plan.md` | Súhrn 8 tematických okruhov, vzorce, plán na 8 týždňov | Hlavný učebný materiál |
+| `tahak-vzorce.md` | Ťahák na 1 stranu: vzorce a kľúčové fakty | Rýchle opakovanie |
 | `otazky-na-precvicovanie.md` | 40 otázok s odpoveďami podľa okruhov | Precvičovanie a samotestovanie |
+| `karticky-anki.txt` | 40 otázok z `otazky-na-precvicovanie.md` vo formáte na import do Anki | Kartičky na opakovanie |
 | `laboratorne-ulohy.md` | 11 laboratórnych kariet (vrátane modelov a oddeľovania) pre úlohu 3: postup, pozorovanie, otázky komisie | Príprava na praktickú časť |
 | `realne-zadania-gymlm-2023.md` | 30 skutočných zadaní z gymlm.sk (2023): témy a typy úloh, bez textu úloh | Vzor štruktúry zadaní |
 
